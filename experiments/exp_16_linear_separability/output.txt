@@ -1,0 +1,9 @@
+=== Experiment 16: Linear Separability Demonstration ===
+Dataset                        | Linear SVM | Perceptron |    RBF SVM
+----------------------------------------------------------------------
+Linearly Separable (Blobs)     |     1.0000 |     1.0000 |     1.0000
+Non-Linear (Circles)           |     0.5850 |     0.6700 |     1.0000
+Non-Linear (XOR)               |     0.6600 |     0.4600 |     0.9750
+
+Conclusion: Linear classifiers achieve ~100% on linearly separable blobs,
+fail on Circles & XOR (~50%), whereas kernel/nonlinear models separate them cleanly.
