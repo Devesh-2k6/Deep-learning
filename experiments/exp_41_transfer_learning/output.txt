@@ -1,0 +1,13 @@
+=== Experiment 41: CNN Transfer Learning (Source 0-4 -> Target 5-9) ===
+Source task (digits 0-4, 675 train): Pretrained Test Acc = 0.9912
+Target task (digits 5-9, few-shot 60 train, 314 test):
+  Scratch CNN (random init)       : Test Acc = 0.9108
+  Transfer Learning (frozen conv) : Test Acc = 0.9140
+  Accuracy Gain from Transfer     : +0.0032
+
+Transfer Learning Confusion Matrix (Target digits 5-9):
+[[60  1  0  3  0]
+ [ 0 62  0  1  0]
+ [ 0  0 57  6  0]
+ [ 1  1  0 59  0]
+ [ 5  0  2  7 49]]
