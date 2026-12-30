@@ -1,0 +1,9 @@
+=== Experiment 38: Restricted Boltzmann Machine (RBM, CD-1) ===
+Architecture: 64 visible -> 36 hidden (Bernoulli-Bernoulli)
+Initial Recon MSE : 0.14466
+Final Train MSE   : 0.05617
+Test Recon MSE    : 0.04287
+
+Downstream Pattern Recognition (Logistic Regression):
+  Raw binarized 64D features : 0.9311
+  RBM learned 36D features   : 0.9111
