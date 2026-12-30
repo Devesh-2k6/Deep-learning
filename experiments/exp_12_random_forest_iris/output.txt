@@ -1,0 +1,28 @@
+=== Experiment 12: Random Forest Classifier on Iris Dataset ===
+Estimators: 100 | OOB Score: 0.9524
+Train Accuracy : 1.0000
+Test Accuracy  : 0.8889
+5-Fold CV Mean : 0.9667 (+/- 0.0211)
+
+Feature Importances:
+  sepal length (cm)   : 0.1206
+  sepal width (cm)    : 0.0243
+  petal length (cm)   : 0.4002
+  petal width (cm)    : 0.4549
+
+Confusion Matrix:
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  4 11]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.78      0.93      0.85        15
+   virginica       0.92      0.73      0.81        15
+
+    accuracy                           0.89        45
+   macro avg       0.90      0.89      0.89        45
+weighted avg       0.90      0.89      0.89        45
+
