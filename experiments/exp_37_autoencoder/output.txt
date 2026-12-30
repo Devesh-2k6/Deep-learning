@@ -1,0 +1,12 @@
+=== Experiment 37: Autoencoder for Dimensionality Reduction ===
+Dataset: Digits (64D normalized to [0,1]) | Train=1347, Test=450
+
+2D Autoencoder (64->32->2->32->64):
+  Compression Ratio: 32x | Final Train MSE: 0.03367 | Test MSE: 0.03812
+
+8D Autoencoder (64->32->8->32->64):
+  Compression Ratio: 8x  | Final Train MSE: 0.01261 | Test MSE: 0.01458
+
+Downstream Logistic Regression Accuracy:
+  Raw 64D pixels      : 0.9622
+  Extracted 8D latent : 0.9111
