@@ -1,0 +1,10 @@
+=== Experiment 15: Image Segmentation ===
+Image: skimage.data.coins | Shape: (303, 384) | Dtype: uint8
+Otsu threshold value     : 107.00
+Foreground pixel ratio   : 38.78%
+Connected components     : 24 segmented regions (after noise removal)
+K-Means (K=3) centers    : [ 48.76 106.16 172.52]
+Multi-Otsu thresholds    : [ 77 139]
+  K-Means Cluster 0 area : 44.84%
+  K-Means Cluster 1 area : 24.76%
+  K-Means Cluster 2 area : 30.39%
