@@ -1,0 +1,26 @@
+=== Experiment 23: Neural Network (Circular Data) ===
+Architecture    : [2, 2, 2, 1] (hidden=[2, 2])
+Activation      : Tanh
+Learning Rate   : 0.1
+Epochs          : 2500
+Total Parameters: 15
+Initial Loss    : 0.6942
+Final Loss      : 0.2939
+Train Accuracy  : 0.9083
+Test Accuracy   : 0.8625
+
+Confusion Matrix (Test):
+[[30 10]
+ [ 1 39]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.97      0.75      0.85        40
+           1       0.80      0.97      0.88        40
+
+    accuracy                           0.86        80
+   macro avg       0.88      0.86      0.86        80
+weighted avg       0.88      0.86      0.86        80
+
+Observation: Zero-centered Tanh learns curved boundaries better than Linear/Sigmoid, though 2 neurons limits closure.
