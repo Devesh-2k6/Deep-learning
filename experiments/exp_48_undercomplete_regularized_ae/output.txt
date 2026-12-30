@@ -1,0 +1,5 @@
+=== Experiment 48: Undercomplete vs Regularized (Sparse+L2+Denoising) AE ===
+Model                              | Latent |  Test MSE | PSNR (dB) | Mean |h|
+------------------------------------------------------------------------------
+Undercomplete AE (clean input)     |     16 |   0.03217 |     14.93 |   0.5369
+Regularized Denoising AE (noisy)   |     96 |   0.05389 |     12.68 |   0.0704
