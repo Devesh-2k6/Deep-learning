@@ -1,0 +1,17 @@
+=== Experiment 46: Encoder-Decoder Seq2Seq Translation (EN -> ES) ===
+Vocab sizes: EN=7, ES=9 | Parallel pairs: 16
+Final Loss: 0.0010 | Final Teacher-Forced Token Acc: 1.0000
+
+Greedy Autoregressive Translations (sample pairs):
+  one two three      -> uno dos tres         (expected: uno dos tres      ) [OK]
+  two three four     -> dos tres cuatro      (expected: dos tres cuatro   ) [OK]
+  three four five    -> tres cuatro cinco    (expected: tres cuatro cinco ) [OK]
+  four five six      -> cuatro cinco seis    (expected: cuatro cinco seis ) [OK]
+  five six seven     -> cinco seis siete     (expected: cinco seis siete  ) [OK]
+  one three five     -> uno tres cinco       (expected: uno tres cinco    ) [OK]
+  two four six       -> dos cuatro seis      (expected: dos cuatro seis   ) [OK]
+  three five one     -> tres cinco uno       (expected: tres cinco uno    ) [OK]
+  four two one       -> cuatro dos uno       (expected: cuatro dos uno    ) [OK]
+  six five four      -> seis cinco cuatro    (expected: seis cinco cuatro ) [OK]
+
+Full Corpus Exact-Match Accuracy: 16/16 (100.0%)
