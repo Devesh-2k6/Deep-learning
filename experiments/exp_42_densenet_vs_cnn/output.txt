@@ -1,0 +1,5 @@
+=== Experiment 42: DenseNet vs Conventional CNN (Pure NumPy) ===
+Model              |  Params | Final Loss | Train Acc |  Test Acc
+------------------------------------------------------------------
+Conventional CNN   |    1954 |     0.0402 |    0.9933 |    0.9667
+DenseNet-Lite      |    1674 |     0.0853 |    0.9725 |    0.9489
