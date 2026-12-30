@@ -1,0 +1,48 @@
+=== Experiment 11: Decision Tree Classifier on Iris Dataset ===
+Criterion: gini | Max depth: 4 | Actual depth: 4 | Leaves: 7
+Train Accuracy: 0.9905
+Test Accuracy : 0.8889
+
+Feature Importances:
+  sepal length (cm)   : 0.0000
+  sepal width (cm)    : 0.0145
+  petal length (cm)   : 0.5490
+  petal width (cm)    : 0.4365
+
+Decision Tree Rules:
+|--- petal length (cm) <= 2.45
+|   |--- class: 0
+|--- petal length (cm) >  2.45
+|   |--- petal width (cm) <= 1.55
+|   |   |--- petal length (cm) <= 4.95
+|   |   |   |--- class: 1
+|   |   |--- petal length (cm) >  4.95
+|   |   |   |--- class: 2
+|   |--- petal width (cm) >  1.55
+|   |   |--- petal width (cm) <= 1.70
+|   |   |   |--- sepal width (cm) <= 2.85
+|   |   |   |   |--- class: 1
+|   |   |   |--- sepal width (cm) >  2.85
+|   |   |   |   |--- class: 2
+|   |   |--- petal width (cm) >  1.70
+|   |   |   |--- petal length (cm) <= 4.85
+|   |   |   |   |--- class: 1
+|   |   |   |--- petal length (cm) >  4.85
+|   |   |   |   |--- class: 2
+
+Confusion Matrix:
+[[15  0  0]
+ [ 0 12  3]
+ [ 0  2 13]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.86      0.80      0.83        15
+   virginica       0.81      0.87      0.84        15
+
+    accuracy                           0.89        45
+   macro avg       0.89      0.89      0.89        45
+weighted avg       0.89      0.89      0.89        45
+
