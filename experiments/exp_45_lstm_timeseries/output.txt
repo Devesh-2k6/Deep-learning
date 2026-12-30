@@ -1,0 +1,9 @@
+=== Experiment 45: LSTM Time-Series Forecasting (Pure NumPy) ===
+Series length: 144 months | Differencing: d=1 (trend-stationary) | Window: 12
+Train windows: 95 | Test windows: 36
+Initial Train MSE (scaled): 0.99716 -> Final: 0.05814
+
+Test Forecast Metrics (original scale):
+  RMSE : 6.0022
+  MAE  : 4.7519
+  R^2  : 0.9607
