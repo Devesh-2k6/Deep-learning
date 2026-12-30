@@ -1,0 +1,27 @@
+=== Experiment 32: MLP for Binary & Multiclass Classification ===
+
+--- Binary Classification (Breast Cancer) ---
+Architecture: [30, 32, 16, 1] | Final Loss: 0.0424
+Test Accuracy: 0.9860
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        53
+      benign       0.99      0.99      0.99        90
+
+    accuracy                           0.99       143
+   macro avg       0.99      0.99      0.99       143
+weighted avg       0.99      0.99      0.99       143
+
+--- Multiclass Classification (Iris) ---
+Architecture: [4, 16, 8, 3] | Final Loss: 0.0492
+Test Accuracy: 0.9474
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        12
+  versicolor       0.92      0.92      0.92        13
+   virginica       0.92      0.92      0.92        13
+
+    accuracy                           0.95        38
+   macro avg       0.95      0.95      0.95        38
+weighted avg       0.95      0.95      0.95        38
+
