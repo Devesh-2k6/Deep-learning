@@ -1,0 +1,8 @@
+=== Experiment 35: Activation Function Comparison (Digits) ===
+Architecture: [64, 64, 32, 10] | lr=0.05 | batch_size=64 | epochs=60
+
+Activation   | Final Loss |  Test Acc | Zero-Act %
+----------------------------------------------------
+ReLU         |     0.0107 |    0.9667 |     50.90%
+Leaky ReLU   |     0.0115 |    0.9578 |      0.00%
+ELU          |     0.0110 |    0.9667 |      0.00%
