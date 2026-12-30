@@ -1,0 +1,15 @@
+=== Experiment 36: Curse of Dimensionality in Neural Networks ===
+Fixed samples: 220 | Informative features: 5 | Remaining features: noise
+
+ Dim (d) |  Train Acc |  Test Acc |     Gap | d_max/d_min
+----------------------------------------------------------
+       5 |     1.0000 |    0.9351 |  0.0649 |     19.4623
+      20 |     1.0000 |    0.7143 |  0.2857 |      2.5295
+      50 |     1.0000 |    0.6234 |  0.3766 |      2.0452
+     150 |     1.0000 |    0.6364 |  0.3636 |      1.4860
+     400 |     1.0000 |    0.5325 |  0.4675 |      1.2641
+     800 |     1.0000 |    0.5325 |  0.4675 |      1.1789
+
+Observation: As dimension d grows with fixed sample size,
+  1) Pairwise distances concentrate (d_max/d_min approaches 1.0).
+  2) The MLP memorizes training noise (Train Acc -> 1.0) while Test Acc drops sharply.
