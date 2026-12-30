@@ -1,0 +1,37 @@
+=== Experiment 39: Convolutional Neural Network (Pure NumPy) ===
+Architecture: Input(1x8x8) -> Conv(8,3x3)+ReLU -> MaxPool(2x2) -> FC(72->32)+ReLU -> FC(32->10)
+Total Parameters : 2746
+Final Train Loss : 0.0184
+Final Train Acc  : 0.9978
+Test Accuracy    : 0.9778
+
+Confusion Matrix:
+[[44  0  0  0  1  0  0  0  0  0]
+ [ 0 45  0  0  1  0  0  0  0  0]
+ [ 0  0 44  0  0  0  0  0  0  0]
+ [ 0  0  0 46  0  0  0  0  0  0]
+ [ 0  0  0  0 44  0  0  0  0  1]
+ [ 0  0  0  0  0 44  0  0  0  2]
+ [ 0  0  0  0  0  0 44  0  1  0]
+ [ 0  0  0  0  0  0  0 45  0  0]
+ [ 0  2  0  0  0  0  1  0 40  0]
+ [ 0  0  0  0  1  0  0  0  0 44]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99        45
+           1       0.96      0.98      0.97        46
+           2       1.00      1.00      1.00        44
+           3       1.00      1.00      1.00        46
+           4       0.94      0.98      0.96        45
+           5       1.00      0.96      0.98        46
+           6       0.98      0.98      0.98        45
+           7       1.00      1.00      1.00        45
+           8       0.98      0.93      0.95        43
+           9       0.94      0.98      0.96        45
+
+    accuracy                           0.98       450
+   macro avg       0.98      0.98      0.98       450
+weighted avg       0.98      0.98      0.98       450
+
