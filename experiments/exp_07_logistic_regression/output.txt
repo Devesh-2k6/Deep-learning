@@ -1,0 +1,32 @@
+=== Experiment 7: Logistic Regression (Breast Cancer) ===
+Samples: 569, Features: 30, Classes: [np.str_('malignant'), np.str_('benign')]
+Accuracy  : 0.9860
+Precision : 0.9889
+Recall    : 0.9889
+F1-Score  : 0.9889
+ROC-AUC   : 0.9977
+
+Confusion Matrix:
+[[52  1]
+ [ 1 89]]
+
+Top 8 Most Influential Features (|coefficient|):
+  worst texture               : -1.2501
+  radius error                : -1.0701
+  worst symmetry              : -0.9570
+  worst concave points        : -0.9419
+  area error                  : -0.9411
+  worst area                  : -0.9258
+  worst radius                : -0.9175
+  worst concavity             : -0.7968
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        53
+      benign       0.99      0.99      0.99        90
+
+    accuracy                           0.99       143
+   macro avg       0.99      0.99      0.99       143
+weighted avg       0.99      0.99      0.99       143
+
