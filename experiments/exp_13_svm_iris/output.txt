@@ -1,0 +1,23 @@
+=== Experiment 13: SVM on Iris Dataset ===
+Kernel Comparison:
+  kernel=linear | Support Vectors= 21 | Test Acc=0.9111
+  kernel=rbf    | Support Vectors= 40 | Test Acc=0.9333
+  kernel=poly   | Support Vectors= 39 | Test Acc=0.8667
+
+Detailed Report (RBF Kernel):
+Confusion Matrix:
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  2 13]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.88      0.93      0.90        15
+   virginica       0.93      0.87      0.90        15
+
+    accuracy                           0.93        45
+   macro avg       0.93      0.93      0.93        45
+weighted avg       0.93      0.93      0.93        45
+
