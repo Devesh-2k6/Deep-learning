@@ -1,0 +1,26 @@
+=== Experiment 25: Neural Network (Two-Class Data) ===
+Architecture    : [2, 2, 2, 2, 1] (hidden=[2, 2, 2])
+Activation      : ReLU
+Learning Rate   : 0.001
+Epochs          : 2000
+Total Parameters: 21
+Initial Loss    : 0.5428
+Final Loss      : 0.4457
+Train Accuracy  : 0.8667
+Test Accuracy   : 0.8500
+
+Confusion Matrix (Test):
+[[35  5]
+ [ 7 33]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.83      0.88      0.85        40
+           1       0.87      0.82      0.85        40
+
+    accuracy                           0.85        80
+   macro avg       0.85      0.85      0.85        80
+weighted avg       0.85      0.85      0.85        80
+
+Observation: A very small learning rate (0.001) with plain GD updates weights very slowly over 2000 epochs.
