@@ -1,0 +1,14 @@
+=== Experiment 31: Maximum Likelihood Estimation (MLE) ===
+
+1. Gaussian MLE (n=500):
+   True parameters       : mu=5.5000, sigma=2.2000
+   Closed-form MLE       : mu=5.5150, sigma=2.1566
+   Numerical Opt MLE     : mu=5.5150, sigma=2.1566
+
+2. Bernoulli MLE (n=300):
+   True p = 0.6800 | MLE p_hat = 0.7200 (216/300 heads)
+
+3. Logistic Regression MLE (Breast Cancer, 5 features):
+   Maximized Log-Likelihood : -84.6116
+   Training Accuracy        : 0.9315
+   Estimated Weights        : [ -0.4592  22.0949  -1.5646 -14.7403 -14.6892  -1.6646]
