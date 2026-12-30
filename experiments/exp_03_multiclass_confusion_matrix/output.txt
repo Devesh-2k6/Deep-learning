@@ -1,0 +1,49 @@
+=== Experiment 3: Multiclass Classification & Confusion Matrix ===
+Dataset: Handwritten Digits (10 classes, 1797 samples, 64 features)
+Model: RBF SVM (C=5.0)
+Train samples: 1347, Test samples: 450
+
+Accuracy          : 0.9800
+Precision (macro) : 0.9804
+Recall (macro)    : 0.9798
+F1-Score (macro)  : 0.9799
+F1-Score (micro)  : 0.9800
+F1-Score (weight) : 0.9800
+
+Confusion Matrix (10x10):
+[[45  0  0  0  0  0  0  0  0  0]
+ [ 0 45  0  0  1  0  0  0  0  0]
+ [ 0  0 44  0  0  0  0  0  0  0]
+ [ 0  0  0 46  0  0  0  0  0  0]
+ [ 0  0  0  0 44  0  0  1  0  0]
+ [ 0  0  0  0  0 45  0  0  0  1]
+ [ 0  0  0  0  0  0 45  0  0  0]
+ [ 0  0  0  0  0  1  0 44  0  0]
+ [ 0  2  0  0  1  0  0  0 40  0]
+ [ 0  0  0  0  0  0  1  1  0 43]]
+
+Most confused pairs (Actual -> Predicted: count):
+  8 -> 1: 2
+  9 -> 7: 1
+  9 -> 6: 1
+  8 -> 4: 1
+  7 -> 5: 1
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        45
+           1       0.96      0.98      0.97        46
+           2       1.00      1.00      1.00        44
+           3       1.00      1.00      1.00        46
+           4       0.96      0.98      0.97        45
+           5       0.98      0.98      0.98        46
+           6       0.98      1.00      0.99        45
+           7       0.96      0.98      0.97        45
+           8       1.00      0.93      0.96        43
+           9       0.98      0.96      0.97        45
+
+    accuracy                           0.98       450
+   macro avg       0.98      0.98      0.98       450
+weighted avg       0.98      0.98      0.98       450
+
