@@ -1,0 +1,26 @@
+=== Experiment 28: Neural Network (Two-Class Data) ===
+Architecture    : [2, 3, 3, 3, 1] (hidden=[3, 3, 3])
+Activation      : Tanh
+Learning Rate   : 0.1
+Epochs          : 2000
+Total Parameters: 37
+Initial Loss    : 0.6439
+Final Loss      : 0.0847
+Train Accuracy  : 0.9625
+Test Accuracy   : 0.9875
+
+Confusion Matrix (Test):
+[[40  0]
+ [ 1 39]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.98      1.00      0.99        40
+           1       1.00      0.97      0.99        40
+
+    accuracy                           0.99        80
+   macro avg       0.99      0.99      0.99        80
+weighted avg       0.99      0.99      0.99        80
+
+Observation: Tanh 3x3 at lr=0.1 learns smooth non-linear decision boundaries on two-class moons.
