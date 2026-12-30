@@ -1,0 +1,26 @@
+=== Experiment 19: Neural Network (Circular Data) ===
+Architecture    : [2, 2, 2, 2, 1] (hidden=[2, 2, 2])
+Activation      : ReLU
+Learning Rate   : 0.1
+Epochs          : 2000
+Total Parameters: 21
+Initial Loss    : 0.6765
+Final Loss      : 0.2876
+Train Accuracy  : 0.8875
+Test Accuracy   : 0.8000
+
+Confusion Matrix (Test):
+[[26 14]
+ [ 2 38]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.93      0.65      0.76        40
+           1       0.73      0.95      0.83        40
+
+    accuracy                           0.80        80
+   macro avg       0.83      0.80      0.80        80
+weighted avg       0.83      0.80      0.80        80
+
+Observation: ReLU with only 2 neurons per layer creates limited piecewise-linear folds; initialization strongly affects fit.
