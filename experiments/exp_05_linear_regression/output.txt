@@ -1,0 +1,23 @@
+=== Experiment 5: Linear Regression ===
+Dataset: Diabetes (442 samples, 10 features)
+Train samples: 353, Test samples: 89
+
+Intercept: 151.3456
+Feature Coefficients:
+  age  :    37.9040
+  sex  :  -241.9644
+  bmi  :   542.4288
+  bp   :   347.7038
+  s1   :  -931.4888
+  s2   :   518.0623
+  s3   :   163.4200
+  s4   :   275.3179
+  s5   :   736.1989
+  s6   :    48.6707
+
+Evaluation Metrics (Test Set):
+  MAE  : 42.7941
+  MSE  : 2900.1936
+  RMSE : 53.8534
+  R^2  : 0.4526
+  Normal Equation max abs diff vs sklearn: 6.68e-13
