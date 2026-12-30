@@ -1,0 +1,26 @@
+=== Experiment 21: Neural Network (Spiral Data) ===
+Architecture    : [2, 3, 3, 3, 1] (hidden=[3, 3, 3])
+Activation      : Sigmoid
+Learning Rate   : 0.1
+Epochs          : 3000
+Total Parameters: 37
+Initial Loss    : 0.7324
+Final Loss      : 0.6887
+Train Accuracy  : 0.6500
+Test Accuracy   : 0.6375
+
+Confusion Matrix (Test):
+[[23 17]
+ [12 28]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.66      0.57      0.61        40
+           1       0.62      0.70      0.66        40
+
+    accuracy                           0.64        80
+   macro avg       0.64      0.64      0.64        80
+weighted avg       0.64      0.64      0.64        80
+
+Observation: Sigmoid suffers from vanishing gradients across 3 narrow hidden layers, struggling on complex spirals.
