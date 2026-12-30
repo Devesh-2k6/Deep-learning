@@ -1,0 +1,27 @@
+=== Experiment 10: Logistic Regression on Iris Dataset ===
+Train samples: 105, Test samples: 45
+Test Accuracy: 0.9111
+
+Confusion Matrix:
+[[15  0  0]
+ [ 0 14  1]
+ [ 0  3 12]]
+
+Coefficients (rows=classes, cols=features):
+[[-1.0773  0.9546 -1.6995 -1.6029]
+ [ 0.4734 -0.4471 -0.1164 -0.793 ]
+ [ 0.6039 -0.5075  1.816   2.396 ]]
+
+Intercepts: [-0.3304  1.7866 -1.4562]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.82      0.93      0.88        15
+   virginica       0.92      0.80      0.86        15
+
+    accuracy                           0.91        45
+   macro avg       0.92      0.91      0.91        45
+weighted avg       0.92      0.91      0.91        45
+
