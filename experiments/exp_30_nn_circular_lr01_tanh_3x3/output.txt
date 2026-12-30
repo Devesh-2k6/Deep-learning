@@ -1,0 +1,26 @@
+=== Experiment 30: Neural Network (Circular Data) ===
+Architecture    : [2, 3, 3, 3, 1] (hidden=[3, 3, 3])
+Activation      : Tanh
+Learning Rate   : 0.1
+Epochs          : 2500
+Total Parameters: 37
+Initial Loss    : 0.6957
+Final Loss      : 0.0042
+Train Accuracy  : 1.0000
+Test Accuracy   : 1.0000
+
+Confusion Matrix (Test):
+[[40  0]
+ [ 0 40]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        40
+           1       1.00      1.00      1.00        40
+
+    accuracy                           1.00        80
+   macro avg       1.00      1.00      1.00        80
+weighted avg       1.00      1.00      1.00        80
+
+Observation: Tanh 3x3 at lr=0.1 easily wraps a closed non-linear boundary around concentric circles.
