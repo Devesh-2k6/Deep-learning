@@ -1,0 +1,26 @@
+=== Experiment 17: Neural Network (Circular Data) ===
+Architecture    : [2, 3, 3, 1] (hidden=[3, 3])
+Activation      : Linear
+Learning Rate   : 0.03
+Epochs          : 1500
+Total Parameters: 25
+Initial Loss    : 0.7640
+Final Loss      : 0.6919
+Train Accuracy  : 0.5292
+Test Accuracy   : 0.4375
+
+Confusion Matrix (Test):
+[[20 20]
+ [25 15]]
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+           0       0.44      0.50      0.47        40
+           1       0.43      0.38      0.40        40
+
+    accuracy                           0.44        80
+   macro avg       0.44      0.44      0.44        80
+weighted avg       0.44      0.44      0.44        80
+
+Observation: Linear layers compose to a single linear map, so accuracy stays near ~50% on concentric circles.
