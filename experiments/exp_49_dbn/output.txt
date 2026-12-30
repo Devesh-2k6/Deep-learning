@@ -1,0 +1,9 @@
+=== Experiment 49: Deep Belief Network (DBN) ===
+Architecture: RBM(64->48) -> RBM(48->24) -> Softmax(24->10)
+RBM1 Pretrain MSE: 0.14606 -> 0.06626
+RBM2 Pretrain MSE: 0.10516 -> 0.02966
+
+Supervised Fine-Tuning (60 epochs):
+  Random-Init MLP Test Accuracy : 0.8844
+  Pretrained DBN  Test Accuracy : 0.9267
+  Gain from Unsupervised Pretr. : +0.0422
