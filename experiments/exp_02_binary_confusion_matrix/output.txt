@@ -1,0 +1,28 @@
+=== Experiment 2: Binary Confusion Matrix ===
+Dataset: Breast Cancer Wisconsin (569 samples, 30 features)
+Classes: 0 = malignant, 1 = benign
+Train samples: 426, Test samples: 143
+
+Binary Confusion Matrix [[TN, FP], [FN, TP]]:
+[[52  1]
+ [ 1 89]]
+
+TN = 52, FP = 1, FN = 1, TP = 89
+Accuracy    : 0.9860
+Error Rate  : 0.0140
+Precision   : 0.9889
+Recall (TPR): 0.9889
+Specificity : 0.9811
+F1-Score    : 0.9889
+ROC-AUC     : 0.9977
+
+Classification Report:
+              precision    recall  f1-score   support
+
+   malignant       0.98      0.98      0.98        53
+      benign       0.99      0.99      0.99        90
+
+    accuracy                           0.99       143
+   macro avg       0.99      0.99      0.99       143
+weighted avg       0.99      0.99      0.99       143
+
