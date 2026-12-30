@@ -1,0 +1,12 @@
+=== Experiment 14: Gradient Descent Optimization ===
+Objective: f(x) = (x - 3)^2 + 2  |  Analytical minimum: x* = 3.0, f(x*) = 2.0
+
+    LR | Steps |      Final x |   Final f(x) | Behaviour
+--------------------------------------------------------------------
+  0.05 |    35 |       2.7997 |       2.0401 | Slow convergence
+  0.20 |    35 |       3.0000 |       2.0000 | Smooth fast convergence
+  0.80 |    35 |       3.0000 |       2.0000 | Oscillatory convergence
+  1.05 |    35 |     227.8195 |   50545.8052 | Divergence (lr > 1)
+
+Linear Regression via Gradient Descent (y = 2.5x + 1.2 + noise):
+  Learned w = 2.5211, b = 0.9625, Final MSE = 1.1737
