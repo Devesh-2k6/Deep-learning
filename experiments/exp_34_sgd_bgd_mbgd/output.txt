@@ -1,0 +1,8 @@
+=== Experiment 34: SGD vs Batch GD vs Mini-Batch GD ===
+Dataset: Breast Cancer | Train=426, Test=143, Epochs=60
+
+Optimizer                |     LR | Final Loss |  Test Acc | Time (ms)
+----------------------------------------------------------------------
+Batch GD                 |  0.100 |     0.1178 |    0.9580 |     11.08
+Mini-Batch GD (bs=32)    |  0.030 |     0.0769 |    0.9860 |     30.30
+Stochastic GD (bs=1)     |  0.005 |     0.0565 |    0.9790 |    551.71
