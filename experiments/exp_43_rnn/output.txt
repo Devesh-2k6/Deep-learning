@@ -1,0 +1,12 @@
+=== Experiment 43: Vanilla RNN (Classification & Prediction) ===
+
+Part A — Sequence Classification (Increasing / Decreasing / Periodic):
+  Final Train Loss : 0.0245 | Test Accuracy: 1.0000
+  Confusion Matrix:
+[[37  0  0]
+ [ 0 38  0]
+ [ 0  0 38]]
+
+Part B — Next-Step Sequence Prediction (Composite Sine Wave):
+  Initial MSE : 0.6366 -> Final Train MSE: 0.0010
+  Test RMSE   : 0.0308
