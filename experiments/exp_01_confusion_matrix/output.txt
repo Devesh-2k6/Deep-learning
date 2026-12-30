@@ -1,0 +1,33 @@
+=== Experiment 1: Confusion Matrix Implementation ===
+Dataset: Wine (3 classes, 13 features)
+Train samples: 124, Test samples: 54
+
+Custom Confusion Matrix (rows=Actual, cols=Predicted):
+[[18  0  0]
+ [ 1 20  0]
+ [ 0  0 15]]
+
+Scikit-learn Confusion Matrix:
+[[18  0  0]
+ [ 1 20  0]
+ [ 0  0 15]]
+Matrices Identical: True
+
+Overall Accuracy: 0.9815
+
+Per-class Metrics derived directly from Confusion Matrix:
+  class_0    | TP=18 FP= 1 FN= 0 TN=35 | Precision=0.9474 Recall=1.0000 F1=0.9730
+  class_1    | TP=20 FP= 0 FN= 1 TN=33 | Precision=1.0000 Recall=0.9524 F1=0.9756
+  class_2    | TP=15 FP= 0 FN= 0 TN=39 | Precision=1.0000 Recall=1.0000 F1=1.0000
+
+Classification Report (sklearn):
+              precision    recall  f1-score   support
+
+     class_0       0.95      1.00      0.97        18
+     class_1       1.00      0.95      0.98        21
+     class_2       1.00      1.00      1.00        15
+
+    accuracy                           0.98        54
+   macro avg       0.98      0.98      0.98        54
+weighted avg       0.98      0.98      0.98        54
+
