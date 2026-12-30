@@ -1,0 +1,20 @@
+=== Experiment 33: Backpropagation from Scratch ===
+Architecture: [2, 8 (tanh), 6 (tanh), 1 (sigmoid)]
+Gradient Check Max Relative Error: 6.97e-11 (PASS)
+Initial Loss : 0.6661 -> Final Loss: 0.0401
+Train Acc    : 0.9833 | Test Acc: 0.9400
+
+Confusion Matrix:
+[[47  3]
+ [ 3 47]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.94      0.94        50
+           1       0.94      0.94      0.94        50
+
+    accuracy                           0.94       100
+   macro avg       0.94      0.94      0.94       100
+weighted avg       0.94      0.94      0.94       100
+
