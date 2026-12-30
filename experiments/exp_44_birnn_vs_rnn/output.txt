@@ -1,0 +1,9 @@
+=== Experiment 44: Bidirectional RNN vs Unidirectional RNN ===
+Task: Sequence labeling y[t] = 1 if (x[t] + x[t+1] + x[t+2]) > 0 (requires future context)
+
+Model                | Final Loss | Train Acc |  Test Acc |  Test F1
+--------------------------------------------------------------------
+Unidirectional RNN   |     0.5411 |    0.7312 |    0.7038 |   0.6988
+Bidirectional RNN    |     0.1045 |    0.9583 |    0.9462 |   0.9434
+
+BiRNN Accuracy Gain over UniRNN: +0.2423
