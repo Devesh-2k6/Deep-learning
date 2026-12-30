@@ -1,0 +1,15 @@
+=== Experiment 50: Generative Adversarial Network (GAN, Pure NumPy) ===
+Dataset: Handwritten Digit '0' (178 real 8x8 images)
+Generator: z(16) -> 48(LReLU) -> 64(Tanh) | Discriminator: 64 -> 48(LReLU) -> 1(Sigmoid)
+Training Iterations: 600 (batch_size=32)
+
+Final Losses:
+  Discriminator Loss : 0.6884
+  Generator Loss     : 0.8713
+
+Generated Image Quality Metrics:
+  D(real) mean prob          : 0.4534
+  D(fake) mean prob          : 0.4406
+  Mean-image L2 discrepancy  : 1.0298
+  Std-image  L2 discrepancy  : 0.5710
+  Mean NN dist to real set   : 1.2576
