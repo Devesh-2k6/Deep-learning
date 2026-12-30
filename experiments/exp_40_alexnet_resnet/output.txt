@@ -1,0 +1,9 @@
+=== Experiment 40: AlexNet-style vs ResNet-style CNN (Pure NumPy) ===
+Dataset: Handwritten Digits (1x8x8, 10 classes) | 25 epochs | lr=0.06
+
+Architecture     |  Params | Final Loss | Train Acc |  Test Acc
+----------------------------------------------------------------
+AlexNet-Lite     |    2854 |     0.0572 |    0.9800 |    0.9600
+ResNet-Lite      |    2538 |     0.0170 |    0.9955 |    0.9756
+
+Note: ResNet-Lite adds an identity skip connection (F(x) + x) enabling cleaner gradient flow.
