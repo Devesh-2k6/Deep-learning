@@ -1,0 +1,37 @@
+=== Experiment 8: KNN on Iris Dataset ===
+Train samples: 105, Test samples: 45
+Using K=5 -> Accuracy: 0.9111
+
+Accuracy vs K:
+  K= 1: 0.9333
+  K= 2: 0.8889
+  K= 3: 0.9111
+  K= 4: 0.9111
+  K= 5: 0.9111
+  K= 6: 0.9111
+  K= 7: 0.9333
+  K= 8: 0.9111
+  K= 9: 0.9556
+  K=10: 0.9333
+  K=11: 0.9556
+  K=12: 0.9556
+  K=13: 0.9333
+  K=14: 0.9556
+  K=15: 0.9333
+
+Confusion Matrix:
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  4 11]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      setosa       1.00      1.00      1.00        15
+  versicolor       0.79      1.00      0.88        15
+   virginica       1.00      0.73      0.85        15
+
+    accuracy                           0.91        45
+   macro avg       0.93      0.91      0.91        45
+weighted avg       0.93      0.91      0.91        45
+
